@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-11-28",
- "pulled": "2026-11-29T18:04+00:00",
+ "through": "2026-11-29",
+ "pulled": "2026-11-30T22:48+00:00",
  "instagram": {
-  "followers_now": 3099,
+  "followers_now": 3236,
   "windows": [
    {
     "start": "2026-08-18",
@@ -148,22 +148,31 @@
    },
    {
     "start": "2026-11-23",
-    "end": "2026-11-28",
-    "partial": true,
-    "views": 511648,
-    "interactions": 26983,
-    "follows": 139,
-    "unfollows": 57,
-    "net_followers": 82
+    "end": "2026-11-29",
+    "partial": false,
+    "views": 984765,
+    "interactions": 50201,
+    "follows": 216,
+    "unfollows": 62,
+    "net_followers": 154
    }
   ],
   "posts": [
+   {
+    "url": "https://www.instagram.com/reel/DgXxfIXxqch/",
+    "created": "2026-11-30",
+    "text": "Delaware State HC and NFL legend DeSean Jackson on the mindset and traits he looks for in recruits \ud83c\udfc8",
+    "type": "VIDEO",
+    "views": 2085,
+    "likes": 26,
+    "comments": 4
+   },
    {
     "url": "https://www.instagram.com/reel/Df-6aUKP_JG/",
     "created": "2026-11-21",
     "text": "@lacy.himself breaks down which NFL players can really game and who he thinks will be grinding GTA 6 \ud83c\udfae",
     "type": "VIDEO",
-    "views": 1470,
+    "views": 1475,
     "likes": 27,
     "comments": 0
    },
@@ -172,7 +181,7 @@
     "created": "2026-11-19",
     "text": "Of all the deadline what-ifs, @benjamin.solak wishes the Packers had landed a RB \ud83e\uddc0",
     "type": "VIDEO",
-    "views": 1757,
+    "views": 1784,
     "likes": 38,
     "comments": 1
    },
