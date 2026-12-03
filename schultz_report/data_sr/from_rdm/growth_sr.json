@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-01",
- "pulled": "2026-12-02T07:09+00:00",
+ "through": "2026-12-02",
+ "pulled": "2026-12-03T11:50+00:00",
  "instagram": {
-  "followers_now": 3656,
+  "followers_now": 3746,
   "windows": [
    {
     "start": "2026-08-18",
@@ -140,7 +140,7 @@
     "start": "2026-11-16",
     "end": "2026-11-22",
     "partial": false,
-    "views": 1817650,
+    "views": 1817651,
     "interactions": 131319,
     "follows": 321,
     "unfollows": 87,
@@ -150,7 +150,7 @@
     "start": "2026-11-23",
     "end": "2026-11-29",
     "partial": false,
-    "views": 984775,
+    "views": 984776,
     "interactions": 50201,
     "follows": 216,
     "unfollows": 62,
@@ -158,13 +158,13 @@
    },
    {
     "start": "2026-11-30",
-    "end": "2026-12-01",
+    "end": "2026-12-02",
     "partial": true,
-    "views": 607228,
-    "interactions": 33430,
-    "follows": 301,
-    "unfollows": 8,
-    "net_followers": 293
+    "views": 726459,
+    "interactions": 44801,
+    "follows": 509,
+    "unfollows": 16,
+    "net_followers": 493
    }
   ],
   "posts": [
@@ -173,7 +173,7 @@
     "created": "2026-12-02",
     "text": "DeSean Jackson tells Jordan and Keyshawn what went into his decision of becoming a coach, and the advice he got from Deion Sanders, Sean McV",
     "type": "VIDEO",
-    "views": 211,
+    "views": 244,
     "likes": 7,
     "comments": 0
    },
@@ -182,8 +182,8 @@
     "created": "2026-11-30",
     "text": "Delaware State HC and NFL legend DeSean Jackson on the mindset and traits he looks for in recruits \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 9404,
-    "likes": 73,
+    "views": 9471,
+    "likes": 77,
     "comments": 7
    },
    {
@@ -191,8 +191,8 @@
     "created": "2026-11-21",
     "text": "@lacy.himself breaks down which NFL players can really game and who he thinks will be grinding GTA 6 \ud83c\udfae",
     "type": "VIDEO",
-    "views": 1483,
-    "likes": 27,
+    "views": 1487,
+    "likes": 28,
     "comments": 0
    },
    {
@@ -200,8 +200,8 @@
     "created": "2026-11-19",
     "text": "Of all the deadline what-ifs, @benjamin.solak wishes the Packers had landed a RB \ud83e\uddc0",
     "type": "VIDEO",
-    "views": 1808,
-    "likes": 38,
+    "views": 1820,
+    "likes": 39,
     "comments": 1
    },
    {
@@ -209,7 +209,7 @@
     "created": "2026-11-13",
     "text": "@benjamin.solak believes Kirk Cousins could be the missing piece that takes Minnesota to the next level. \ud83d\udc40\n\nWith an elite defense and Justin",
     "type": "VIDEO",
-    "views": 2737,
+    "views": 2738,
     "likes": 97,
     "comments": 0
    }
