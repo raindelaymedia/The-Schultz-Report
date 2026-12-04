@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-02",
- "pulled": "2026-12-03T11:50+00:00",
+ "through": "2026-12-03",
+ "pulled": "2026-12-04T18:13+00:00",
  "instagram": {
-  "followers_now": 3746,
+  "followers_now": 3762,
   "windows": [
    {
     "start": "2026-08-18",
@@ -158,23 +158,32 @@
    },
    {
     "start": "2026-11-30",
-    "end": "2026-12-02",
+    "end": "2026-12-03",
     "partial": true,
-    "views": 726459,
-    "interactions": 44801,
-    "follows": 509,
-    "unfollows": 16,
-    "net_followers": 493
+    "views": 790518,
+    "interactions": 47910,
+    "follows": 623,
+    "unfollows": 30,
+    "net_followers": 593
    }
   ],
   "posts": [
    {
+    "url": "https://www.instagram.com/reel/Dgf1AQiB2IA/",
+    "created": "2026-12-03",
+    "text": "DeSean Jackson on becoming a head coach and the advice he got from Deion, McVay, and Andy Reid \ud83c\udfc8\n\nCongrats on the new @bcugridiron job, @0ne",
+    "type": "VIDEO",
+    "views": 276,
+    "likes": 16,
+    "comments": 0
+   },
+   {
     "url": "https://www.instagram.com/reel/DgbYs5cxr05/",
     "created": "2026-12-02",
-    "text": "DeSean Jackson tells Jordan and Keyshawn what went into his decision of becoming a coach, and the advice he got from Deion Sanders, Sean McV",
+    "text": "DeSean Jackson on why players respect coaches who have played the game themselves \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 244,
-    "likes": 7,
+    "views": 994,
+    "likes": 27,
     "comments": 0
    },
    {
@@ -182,9 +191,9 @@
     "created": "2026-11-30",
     "text": "Delaware State HC and NFL legend DeSean Jackson on the mindset and traits he looks for in recruits \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 9471,
-    "likes": 77,
-    "comments": 7
+    "views": 9915,
+    "likes": 89,
+    "comments": 8
    },
    {
     "url": "https://www.instagram.com/reel/Df-6aUKP_JG/",
