@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-03",
- "pulled": "2026-12-04T18:13+00:00",
+ "through": "2026-12-04",
+ "pulled": "2026-12-05T18:15+00:00",
  "instagram": {
-  "followers_now": 3762,
+  "followers_now": 3793,
   "windows": [
    {
     "start": "2026-08-18",
@@ -158,13 +158,13 @@
    },
    {
     "start": "2026-11-30",
-    "end": "2026-12-03",
+    "end": "2026-12-04",
     "partial": true,
-    "views": 790518,
-    "interactions": 47910,
-    "follows": 623,
-    "unfollows": 30,
-    "net_followers": 593
+    "views": 1061675,
+    "interactions": 70349,
+    "follows": 655,
+    "unfollows": 36,
+    "net_followers": 619
    }
   ],
   "posts": [
@@ -173,7 +173,7 @@
     "created": "2026-12-03",
     "text": "DeSean Jackson on becoming a head coach and the advice he got from Deion, McVay, and Andy Reid \ud83c\udfc8\n\nCongrats on the new @bcugridiron job, @0ne",
     "type": "VIDEO",
-    "views": 276,
+    "views": 299,
     "likes": 16,
     "comments": 0
    },
@@ -182,17 +182,17 @@
     "created": "2026-12-02",
     "text": "DeSean Jackson on why players respect coaches who have played the game themselves \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 994,
-    "likes": 27,
-    "comments": 0
+    "views": 1206,
+    "likes": 33,
+    "comments": 1
    },
    {
     "url": "https://www.instagram.com/reel/DgXxfIXxqch/",
     "created": "2026-11-30",
     "text": "Delaware State HC and NFL legend DeSean Jackson on the mindset and traits he looks for in recruits \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 9915,
-    "likes": 89,
+    "views": 10154,
+    "likes": 92,
     "comments": 8
    },
    {
@@ -200,7 +200,7 @@
     "created": "2026-11-21",
     "text": "@lacy.himself breaks down which NFL players can really game and who he thinks will be grinding GTA 6 \ud83c\udfae",
     "type": "VIDEO",
-    "views": 1487,
+    "views": 1490,
     "likes": 28,
     "comments": 0
    },
@@ -209,18 +209,9 @@
     "created": "2026-11-19",
     "text": "Of all the deadline what-ifs, @benjamin.solak wishes the Packers had landed a RB \ud83e\uddc0",
     "type": "VIDEO",
-    "views": 1820,
+    "views": 1821,
     "likes": 39,
     "comments": 1
-   },
-   {
-    "url": "https://www.instagram.com/reel/DfsUtTlhA4Y/",
-    "created": "2026-11-13",
-    "text": "@benjamin.solak believes Kirk Cousins could be the missing piece that takes Minnesota to the next level. \ud83d\udc40\n\nWith an elite defense and Justin",
-    "type": "VIDEO",
-    "views": 2738,
-    "likes": 97,
-    "comments": 0
    }
   ]
  }
