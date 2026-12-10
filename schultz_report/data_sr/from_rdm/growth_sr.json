@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-08",
- "pulled": "2026-12-09T18:01+00:00",
+ "through": "2026-12-09",
+ "pulled": "2026-12-10T00:20+00:00",
  "instagram": {
-  "followers_now": 4021,
+  "followers_now": 4031,
   "windows": [
    {
     "start": "2026-08-18",
@@ -168,10 +168,10 @@
    },
    {
     "start": "2026-12-07",
-    "end": "2026-12-08",
+    "end": "2026-12-09",
     "partial": true,
-    "views": 600303,
-    "interactions": 49564,
+    "views": 747356,
+    "interactions": 60529,
     "follows": 209,
     "unfollows": 11,
     "net_followers": 198
@@ -183,7 +183,7 @@
     "created": "2026-12-03",
     "text": "DeSean Jackson on becoming a head coach and the advice he got from Deion, McVay, and Andy Reid \ud83c\udfc8\n\nCongrats on the new @bcugridiron job, @0ne",
     "type": "VIDEO",
-    "views": 325,
+    "views": 328,
     "likes": 16,
     "comments": 0
    },
@@ -192,7 +192,7 @@
     "created": "2026-12-02",
     "text": "DeSean Jackson on why players respect coaches who have played the game themselves \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 1542,
+    "views": 1557,
     "likes": 39,
     "comments": 1
    },
@@ -201,7 +201,7 @@
     "created": "2026-11-30",
     "text": "Delaware State HC and NFL legend DeSean Jackson on the mindset and traits he looks for in recruits \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 10354,
+    "views": 10371,
     "likes": 97,
     "comments": 8
    },
