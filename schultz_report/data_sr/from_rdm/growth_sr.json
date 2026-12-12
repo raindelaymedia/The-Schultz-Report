@@ -1,17 +1,17 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-09",
- "pulled": "2026-12-10T00:20+00:00",
+ "through": "2026-12-11",
+ "pulled": "2026-12-12T01:16+00:00",
  "instagram": {
-  "followers_now": 4031,
+  "followers_now": 4166,
   "windows": [
    {
     "start": "2026-08-18",
     "end": "2026-08-23",
     "partial": false,
     "views": 164458,
-    "interactions": 7006,
+    "interactions": 5682,
     "follows": 1029,
     "unfollows": 88,
     "net_followers": 941
@@ -21,7 +21,7 @@
     "end": "2026-08-30",
     "partial": false,
     "views": 355055,
-    "interactions": 21968,
+    "interactions": 16605,
     "follows": 144,
     "unfollows": 398,
     "net_followers": -254
@@ -30,8 +30,8 @@
     "start": "2026-08-31",
     "end": "2026-09-06",
     "partial": false,
-    "views": 516513,
-    "interactions": 27093,
+    "views": 516514,
+    "interactions": 22880,
     "follows": 532,
     "unfollows": 276,
     "net_followers": 256
@@ -41,7 +41,7 @@
     "end": "2026-09-13",
     "partial": false,
     "views": 331637,
-    "interactions": 18382,
+    "interactions": 15511,
     "follows": 122,
     "unfollows": 185,
     "net_followers": -63
@@ -51,7 +51,7 @@
     "end": "2026-09-20",
     "partial": false,
     "views": 260865,
-    "interactions": 16694,
+    "interactions": 15306,
     "follows": 1851,
     "unfollows": 879,
     "net_followers": 972
@@ -61,7 +61,7 @@
     "end": "2026-09-27",
     "partial": false,
     "views": 246979,
-    "interactions": 14969,
+    "interactions": 13447,
     "follows": 1386,
     "unfollows": 1049,
     "net_followers": 337
@@ -71,7 +71,7 @@
     "end": "2026-10-04",
     "partial": false,
     "views": 370660,
-    "interactions": 31363,
+    "interactions": 27241,
     "follows": 859,
     "unfollows": 870,
     "net_followers": -11
@@ -81,7 +81,7 @@
     "end": "2026-10-11",
     "partial": false,
     "views": 710920,
-    "interactions": 31994,
+    "interactions": 28696,
     "follows": 683,
     "unfollows": 639,
     "net_followers": 44
@@ -91,7 +91,7 @@
     "end": "2026-10-18",
     "partial": false,
     "views": 592969,
-    "interactions": 38176,
+    "interactions": 31358,
     "follows": 580,
     "unfollows": 646,
     "net_followers": -66
@@ -101,7 +101,7 @@
     "end": "2026-10-25",
     "partial": false,
     "views": 325024,
-    "interactions": 17455,
+    "interactions": 14282,
     "follows": 189,
     "unfollows": 208,
     "net_followers": -19
@@ -111,7 +111,7 @@
     "end": "2026-11-01",
     "partial": false,
     "views": 1856808,
-    "interactions": 69822,
+    "interactions": 56681,
     "follows": 295,
     "unfollows": 151,
     "net_followers": 144
@@ -121,7 +121,7 @@
     "end": "2026-11-08",
     "partial": false,
     "views": 621476,
-    "interactions": 32356,
+    "interactions": 26288,
     "follows": 267,
     "unfollows": 118,
     "net_followers": 149
@@ -131,7 +131,7 @@
     "end": "2026-11-15",
     "partial": false,
     "views": 825778,
-    "interactions": 29384,
+    "interactions": 23178,
     "follows": 523,
     "unfollows": 183,
     "net_followers": 340
@@ -141,7 +141,7 @@
     "end": "2026-11-22",
     "partial": false,
     "views": 1817651,
-    "interactions": 131319,
+    "interactions": 122101,
     "follows": 321,
     "unfollows": 87,
     "net_followers": 234
@@ -150,8 +150,8 @@
     "start": "2026-11-23",
     "end": "2026-11-29",
     "partial": false,
-    "views": 984776,
-    "interactions": 50201,
+    "views": 984777,
+    "interactions": 45574,
     "follows": 216,
     "unfollows": 62,
     "net_followers": 154
@@ -160,21 +160,21 @@
     "start": "2026-11-30",
     "end": "2026-12-06",
     "partial": false,
-    "views": 1245872,
-    "interactions": 80739,
+    "views": 1245874,
+    "interactions": 68930,
     "follows": 693,
     "unfollows": 55,
     "net_followers": 638
    },
    {
     "start": "2026-12-07",
-    "end": "2026-12-09",
+    "end": "2026-12-11",
     "partial": true,
-    "views": 747356,
-    "interactions": 60529,
-    "follows": 209,
-    "unfollows": 11,
-    "net_followers": 198
+    "views": 1444298,
+    "interactions": 81170,
+    "follows": 348,
+    "unfollows": 24,
+    "net_followers": 324
    }
   ],
   "posts": [
@@ -183,8 +183,8 @@
     "created": "2026-12-03",
     "text": "DeSean Jackson on becoming a head coach and the advice he got from Deion, McVay, and Andy Reid \ud83c\udfc8\n\nCongrats on the new @bcugridiron job, @0ne",
     "type": "VIDEO",
-    "views": 328,
-    "likes": 16,
+    "views": 338,
+    "likes": 18,
     "comments": 0
    },
    {
@@ -192,8 +192,8 @@
     "created": "2026-12-02",
     "text": "DeSean Jackson on why players respect coaches who have played the game themselves \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 1557,
-    "likes": 39,
+    "views": 1831,
+    "likes": 54,
     "comments": 1
    },
    {
@@ -201,8 +201,8 @@
     "created": "2026-11-30",
     "text": "Delaware State HC and NFL legend DeSean Jackson on the mindset and traits he looks for in recruits \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 10371,
-    "likes": 97,
+    "views": 10585,
+    "likes": 105,
     "comments": 8
    },
    {
@@ -210,18 +210,9 @@
     "created": "2026-11-21",
     "text": "@lacy.himself breaks down which NFL players can really game and who he thinks will be grinding GTA 6 \ud83c\udfae",
     "type": "VIDEO",
-    "views": 1491,
+    "views": 1497,
     "likes": 28,
     "comments": 0
-   },
-   {
-    "url": "https://www.instagram.com/reel/Df58MCmN0hC/",
-    "created": "2026-11-19",
-    "text": "Of all the deadline what-ifs, @benjamin.solak wishes the Packers had landed a RB \ud83e\uddc0",
-    "type": "VIDEO",
-    "views": 1821,
-    "likes": 39,
-    "comments": 1
    }
   ]
  }
