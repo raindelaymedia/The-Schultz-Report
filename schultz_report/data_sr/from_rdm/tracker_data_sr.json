@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T01:14:08.489025",
+  "generated": "2026-12-12T02:38:12.276833",
   "rdm_start": "2026-08-18",
   "months": [
     "2026-12",
@@ -17,7 +17,7 @@
   ],
   "yt": {
     "vids": {
-      "2026-12": 265226,
+      "2026-12": 265141,
       "2026-11": 1116886,
       "2026-10": 661406,
       "2026-09": 245842,
@@ -31,7 +31,7 @@
       "2026-01": 1242534
     },
     "shorts": {
-      "2026-12": 427638,
+      "2026-12": 426830,
       "2026-11": 2990313,
       "2026-10": 2729634,
       "2026-09": 1588171,
@@ -144,10 +144,10 @@
       "2026-04": 57,
       "2026-03": 18,
       "2026-02": 51,
-      "2026-01": 74
+      "2026-01": 73
     },
     "search_pct": {
-      "2026-12": 0.0228,
+      "2026-12": 0.023,
       "2026-11": 0.0133,
       "2026-10": 0.0225,
       "2026-09": 0.0331,
@@ -163,7 +163,7 @@
   },
   "traffic": {
     "paid_pct": {
-      "2026-12": 0.494,
+      "2026-12": 0.4943,
       "2026-11": 0.8625,
       "2026-10": 0.3992,
       "2026-09": 0.073,
@@ -177,7 +177,7 @@
       "2026-01": 0.9568
     },
     "organic_pct": {
-      "2026-12": 0.506,
+      "2026-12": 0.5057,
       "2026-11": 0.1375,
       "2026-10": 0.6008,
       "2026-09": 0.927,
@@ -191,7 +191,7 @@
       "2026-01": 0.0432
     },
     "paid_views": {
-      "2026-12": 341782,
+      "2026-12": 341554,
       "2026-11": 3542874,
       "2026-10": 1353703,
       "2026-09": 133948,
@@ -205,7 +205,7 @@
       "2026-01": 4454936
     },
     "organic_views": {
-      "2026-12": 350061,
+      "2026-12": 349396,
       "2026-11": 564730,
       "2026-10": 2037337,
       "2026-09": 1700065,
@@ -219,7 +219,7 @@
       "2026-01": 201321
     },
     "search_pct": {
-      "2026-12": 0.0228,
+      "2026-12": 0.023,
       "2026-11": 0.0133,
       "2026-10": 0.0225,
       "2026-09": 0.0331,
@@ -262,20 +262,20 @@
     },
     "sources": {
       "2026-12": {
-        "NO_LINK_OTHER": 1384,
-        "SUBSCRIBER": 84607,
-        "YT_CHANNEL": 1404,
-        "YT_SEARCH": 15794,
-        "RELATED_VIDEO": 473,
-        "YT_OTHER_PAGE": 3108,
-        "EXT_URL": 3067,
+        "NO_LINK_OTHER": 1381,
+        "SUBSCRIBER": 84599,
+        "YT_CHANNEL": 1414,
+        "YT_SEARCH": 15895,
+        "RELATED_VIDEO": 472,
+        "YT_OTHER_PAGE": 3070,
+        "EXT_URL": 3064,
         "PLAYLIST": 126,
-        "NOTIFICATION": 129,
+        "NOTIFICATION": 128,
         "END_SCREEN": 19,
-        "SHORTS": 239847,
-        "SOUND_PAGE": 26,
+        "SHORTS": 239124,
+        "SOUND_PAGE": 27,
         "SHORTS_CONTENT_LINKS": 75,
-        "ADVERTISING": 341782,
+        "ADVERTISING": 341554,
         "HASHTAGS": 2
       },
       "2026-11": {
@@ -546,7 +546,7 @@
         "title": "Shady McCoy Names the NFL\u2019s Best Running Backs + Why Andy Reid Is the Best Ever",
         "published": "2026-12-04",
         "type": "long",
-        "views": 42425,
+        "views": 42423,
         "likes": 9,
         "thumbnail": "https://i.ytimg.com/vi/7kO1DazKQ0Q/hqdefault.jpg"
       },
@@ -564,7 +564,7 @@
         "title": "Keyshawn Johnson Says Boomer Esiason Needs To STOP Attacking Players",
         "published": "2026-12-11",
         "type": "long",
-        "views": 6749,
+        "views": 7252,
         "likes": 6,
         "thumbnail": "https://i.ytimg.com/vi/QY6P1yvkEKY/hqdefault.jpg"
       }
@@ -584,7 +584,7 @@
         "title": "How Mike McCarthy Tried To Pick Up The Pieces After Rodgers\u2019 Exit",
         "published": "2026-12-03",
         "type": "mid",
-        "views": 24144,
+        "views": 24145,
         "likes": 75,
         "thumbnail": "https://i.ytimg.com/vi/P9XBd0fmmHI/hqdefault.jpg"
       },
@@ -593,7 +593,7 @@
         "title": "Chris Cole on His NFL Future + the Injury That Changed His Path",
         "published": "2026-12-04",
         "type": "mid",
-        "views": 12143,
+        "views": 12151,
         "likes": 5,
         "thumbnail": "https://i.ytimg.com/vi/uwkiNzUQRUY/hqdefault.jpg"
       },
@@ -622,8 +622,8 @@
         "title": "LeSean McCoy on Mike Evans: \"He's the greatest teammate by definition.\" \ud83e\udd1d",
         "published": "2026-12-08",
         "type": "short",
-        "views": 130291,
-        "likes": 2626,
+        "views": 130566,
+        "likes": 2636,
         "thumbnail": "https://i.ytimg.com/vi/OjvHPoyZGds/hqdefault.jpg"
       },
       {
@@ -649,7 +649,7 @@
         "title": "Josh Downs gave a glimpse Thursday of why the Chiefs made him a priority \ud83d\udcc8",
         "published": "2026-12-07",
         "type": "short",
-        "views": 18433,
+        "views": 18435,
         "likes": 126,
         "thumbnail": "https://i.ytimg.com/vi/-hV325uiSSw/hqdefault.jpg"
       },
@@ -742,7 +742,7 @@
           "month": "2026-12",
           "type": "long",
           "duration_sec": 5944,
-          "views": 42423,
+          "views": 42424,
           "likes": 9,
           "comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/7kO1DazKQ0Q/hqdefault.jpg"
@@ -766,7 +766,7 @@
           "month": "2026-12",
           "type": "long",
           "duration_sec": 3182,
-          "views": 6749,
+          "views": 7252,
           "likes": 6,
           "comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/QY6P1yvkEKY/hqdefault.jpg"
@@ -778,7 +778,7 @@
           "month": "2026-12",
           "type": "long",
           "duration_sec": 3762,
-          "views": 6477,
+          "views": 6648,
           "likes": 6,
           "comments": 1,
           "thumbnail": "https://i.ytimg.com/vi/_Wiw4sppaa4/hqdefault.jpg"
@@ -804,7 +804,7 @@
           "month": "2026-12",
           "type": "mid",
           "duration_sec": 256,
-          "views": 24144,
+          "views": 24145,
           "likes": 75,
           "comments": 37,
           "thumbnail": "https://i.ytimg.com/vi/P9XBd0fmmHI/hqdefault.jpg"
@@ -816,7 +816,7 @@
           "month": "2026-12",
           "type": "mid",
           "duration_sec": 354,
-          "views": 12143,
+          "views": 12151,
           "likes": 5,
           "comments": 2,
           "thumbnail": "https://i.ytimg.com/vi/uwkiNzUQRUY/hqdefault.jpg"
@@ -852,7 +852,7 @@
           "month": "2026-12",
           "type": "mid",
           "duration_sec": 366,
-          "views": 10415,
+          "views": 11013,
           "likes": 0,
           "comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/qDEQXjF9srU/hqdefault.jpg"
@@ -864,7 +864,7 @@
           "month": "2026-12",
           "type": "mid",
           "duration_sec": 299,
-          "views": 10260,
+          "views": 10720,
           "likes": 2,
           "comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/TwI5ZHewXVQ/hqdefault.jpg"
@@ -880,6 +880,18 @@
           "likes": 2,
           "comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/lAlkrvCom0I/hqdefault.jpg"
+        },
+        {
+          "id": "nq1RTbgtiRQ",
+          "title": "JC Latham Became The Top OT Recruit By Accident",
+          "published": "2026-12-12",
+          "month": "2026-12",
+          "type": "mid",
+          "duration_sec": 272,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "thumbnail": "https://i9.ytimg.com/vi/nq1RTbgtiRQ/hqdefault.jpg?sqp=CNTl8tgG&rs=AOn4CLCATmmKkKP3byA4L1oIW4lzIBMrZQ"
         }
       ],
       "short": [
@@ -890,8 +902,8 @@
           "month": "2026-12",
           "type": "short",
           "duration_sec": 53,
-          "views": 130291,
-          "likes": 2626,
+          "views": 130566,
+          "likes": 2636,
           "comments": 92,
           "thumbnail": "https://i.ytimg.com/vi/OjvHPoyZGds/hqdefault.jpg"
         },
@@ -926,7 +938,7 @@
           "month": "2026-12",
           "type": "short",
           "duration_sec": 84,
-          "views": 18433,
+          "views": 18435,
           "likes": 126,
           "comments": 5,
           "thumbnail": "https://i.ytimg.com/vi/-hV325uiSSw/hqdefault.jpg"
@@ -986,7 +998,7 @@
           "month": "2026-12",
           "type": "short",
           "duration_sec": 101,
-          "views": 7583,
+          "views": 7592,
           "likes": 70,
           "comments": 17,
           "thumbnail": "https://i.ytimg.com/vi/Sw1rwvHgpn4/hqdefault.jpg"
@@ -1026,7 +1038,7 @@
           "month": "2026-11",
           "type": "long",
           "duration_sec": 4347,
-          "views": 75265,
+          "views": 75268,
           "likes": 29,
           "comments": 3,
           "thumbnail": "https://i.ytimg.com/vi/_Gg15qsjsgI/hqdefault.jpg"
@@ -1100,8 +1112,8 @@
           "month": "2026-11",
           "type": "mid",
           "duration_sec": 262,
-          "views": 54907,
-          "likes": 194,
+          "views": 54909,
+          "likes": 195,
           "comments": 11,
           "thumbnail": "https://i.ytimg.com/vi/siFCUH8MU1c/hqdefault.jpg"
         },
@@ -1112,7 +1124,7 @@
           "month": "2026-11",
           "type": "mid",
           "duration_sec": 235,
-          "views": 48938,
+          "views": 48940,
           "likes": 159,
           "comments": 42,
           "thumbnail": "https://i.ytimg.com/vi/HpOtr2G4pEk/hqdefault.jpg"
@@ -1196,7 +1208,7 @@
           "month": "2026-11",
           "type": "mid",
           "duration_sec": 274,
-          "views": 31245,
+          "views": 31249,
           "likes": 2,
           "comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/jxth0z4hurE/hqdefault.jpg"
@@ -1222,8 +1234,8 @@
           "month": "2026-11",
           "type": "short",
           "duration_sec": 79,
-          "views": 79794,
-          "likes": 625,
+          "views": 79795,
+          "likes": 626,
           "comments": 11,
           "thumbnail": "https://i.ytimg.com/vi/FkWWBXkzimk/hqdefault.jpg"
         },
@@ -1270,7 +1282,7 @@
           "month": "2026-11",
           "type": "short",
           "duration_sec": 128,
-          "views": 58192,
+          "views": 58194,
           "likes": 911,
           "comments": 64,
           "thumbnail": "https://i.ytimg.com/vi/BzGrFW4Apfk/hqdefault.jpg"
@@ -1370,7 +1382,7 @@
           "month": "2026-10",
           "type": "long",
           "duration_sec": 3257,
-          "views": 65446,
+          "views": 65447,
           "likes": 17,
           "comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/msLaWEymGp8/hqdefault.jpg"
@@ -1444,7 +1456,7 @@
           "month": "2026-10",
           "type": "mid",
           "duration_sec": 886,
-          "views": 40066,
+          "views": 40074,
           "likes": 238,
           "comments": 18,
           "thumbnail": "https://i.ytimg.com/vi/_w1qEA8Gnds/hqdefault.jpg"
@@ -1566,8 +1578,8 @@
           "month": "2026-10",
           "type": "short",
           "duration_sec": 64,
-          "views": 444606,
-          "likes": 14036,
+          "views": 444626,
+          "likes": 14037,
           "comments": 321,
           "thumbnail": "https://i.ytimg.com/vi/tebEnEooSjo/hqdefault.jpg"
         },
@@ -1614,7 +1626,7 @@
           "month": "2026-10",
           "type": "short",
           "duration_sec": 80,
-          "views": 117094,
+          "views": 117095,
           "likes": 3740,
           "comments": 476,
           "thumbnail": "https://i.ytimg.com/vi/XXTGDhRWv1U/hqdefault.jpg"
@@ -1626,7 +1638,7 @@
           "month": "2026-10",
           "type": "short",
           "duration_sec": 120,
-          "views": 63318,
+          "views": 63320,
           "likes": 1321,
           "comments": 66,
           "thumbnail": "https://i.ytimg.com/vi/5s1Ew-tPu10/hqdefault.jpg"
@@ -1922,8 +1934,8 @@
           "month": "2026-09",
           "type": "short",
           "duration_sec": 108,
-          "views": 2165564,
-          "likes": 68096,
+          "views": 2165567,
+          "likes": 68097,
           "comments": 594,
           "thumbnail": "https://i.ytimg.com/vi/3yuqHB3KtDg/hqdefault.jpg"
         },
@@ -1958,7 +1970,7 @@
           "month": "2026-09",
           "type": "short",
           "duration_sec": 39,
-          "views": 9638,
+          "views": 9640,
           "likes": 180,
           "comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/tN3zPe3gm54/hqdefault.jpg"
@@ -2046,7 +2058,7 @@
           "month": "2026-08",
           "type": "long",
           "duration_sec": 2727,
-          "views": 42213,
+          "views": 42215,
           "likes": 400,
           "comments": 52,
           "thumbnail": "https://i.ytimg.com/vi/T1waul7OsiE/hqdefault.jpg"
@@ -2058,7 +2070,7 @@
           "month": "2026-08",
           "type": "long",
           "duration_sec": 2568,
-          "views": 29966,
+          "views": 29967,
           "likes": 366,
           "comments": 45,
           "thumbnail": "https://i.ytimg.com/vi/h-8r_cWNTCY/hqdefault.jpg"
@@ -2312,7 +2324,7 @@
           "month": "2026-04",
           "type": "mid",
           "duration_sec": 1199,
-          "views": 30115,
+          "views": 30120,
           "likes": 23,
           "comments": 22,
           "thumbnail": "https://i.ytimg.com/vi/wWsTtazHcbI/hqdefault.jpg"
@@ -2366,18 +2378,6 @@
           "likes": 151,
           "comments": 10,
           "thumbnail": "https://i.ytimg.com/vi/8UNVBjD6X3E/hqdefault.jpg"
-        },
-        {
-          "id": "pFAHBau72UE",
-          "title": "Why Brandon Cisse Might Be the Next Elite NFL DB",
-          "published": "2026-04-22",
-          "month": "2026-04",
-          "type": "short",
-          "duration_sec": 33,
-          "views": 37093,
-          "likes": 84,
-          "comments": 3,
-          "thumbnail": "https://i.ytimg.com/vi/pFAHBau72UE/hqdefault.jpg"
         },
         {
           "id": "dWusPOI8lF0",
@@ -2450,6 +2450,18 @@
           "likes": 56,
           "comments": 5,
           "thumbnail": "https://i.ytimg.com/vi/cEvjg3T-nrg/hqdefault.jpg"
+        },
+        {
+          "id": "XZ5EXsLCcEk",
+          "title": "David Bailey Has That Old-School NFL LB Mentality",
+          "published": "2026-04-21",
+          "month": "2026-04",
+          "type": "short",
+          "duration_sec": 35,
+          "views": 31627,
+          "likes": 11,
+          "comments": 0,
+          "thumbnail": "https://i.ytimg.com/vi/XZ5EXsLCcEk/hqdefault.jpg"
         }
       ]
     },
@@ -3092,15 +3104,27 @@
   },
   "all_videos": [
     {
+      "id": "nq1RTbgtiRQ",
+      "title": "JC Latham Became The Top OT Recruit By Accident",
+      "published": "2026-12-12",
+      "month": "2026-12",
+      "type": "mid",
+      "duration_sec": 272,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "thumbnail": "https://i9.ytimg.com/vi/nq1RTbgtiRQ/hqdefault.jpg?sqp=CNTl8tgG&rs=AOn4CLCATmmKkKP3byA4L1oIW4lzIBMrZQ"
+    },
+    {
       "id": "OEV6SOXgGjE",
       "title": "GRIT: Jev\u00f3n Holland's goal in middle school was to GO D1. Soon the offers were POURING in \ud83d\udcaf\ud83d\udc4f",
       "published": "2026-12-12",
       "month": "2026-12",
       "type": "short",
       "duration_sec": 141,
-      "views": 410,
-      "likes": 6,
-      "comments": 1,
+      "views": 736,
+      "likes": 20,
+      "comments": 2,
       "thumbnail": "https://i.ytimg.com/vi/OEV6SOXgGjE/hqdefault.jpg"
     },
     {
@@ -3122,8 +3146,8 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 71,
-      "views": 293,
-      "likes": 7,
+      "views": 351,
+      "likes": 8,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/wSA0-eJd894/hqdefault.jpg"
     },
@@ -3134,7 +3158,7 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 175,
-      "views": 1074,
+      "views": 1129,
       "likes": 11,
       "comments": 6,
       "thumbnail": "https://i.ytimg.com/vi/w3Lf3lqMvKU/hqdefault.jpg"
@@ -3149,7 +3173,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumbnail": "https://i9.ytimg.com/vi/4qYONwdV_Mk/hqdefault.jpg?sqp=COi98tgG&rs=AOn4CLDaV3yRpE0yBCikCmYBpEVBEVcPUQ"
+      "thumbnail": "https://i9.ytimg.com/vi/4qYONwdV_Mk/hqdefault.jpg?sqp=CNTl8tgG&rs=AOn4CLAUxg6zW4NoblM4zQphdHiOIa1WLw"
     },
     {
       "id": "RUhCfmD5814",
@@ -3158,8 +3182,8 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 83,
-      "views": 1061,
-      "likes": 34,
+      "views": 1101,
+      "likes": 35,
       "comments": 2,
       "thumbnail": "https://i.ytimg.com/vi/RUhCfmD5814/hqdefault.jpg"
     },
@@ -3170,8 +3194,8 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 26,
-      "views": 1247,
-      "likes": 12,
+      "views": 1284,
+      "likes": 13,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/38AQYTBwXlY/hqdefault.jpg"
     },
@@ -3182,7 +3206,7 @@
       "month": "2026-12",
       "type": "long",
       "duration_sec": 3182,
-      "views": 6749,
+      "views": 7252,
       "likes": 6,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/QY6P1yvkEKY/hqdefault.jpg"
@@ -3206,7 +3230,7 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 79,
-      "views": 451,
+      "views": 490,
       "likes": 7,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/rhDwLfPpFeg/hqdefault.jpg"
@@ -3230,7 +3254,7 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 150,
-      "views": 1455,
+      "views": 1463,
       "likes": 45,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/_tYOgqOLavY/hqdefault.jpg"
@@ -3242,7 +3266,7 @@
       "month": "2026-12",
       "type": "long",
       "duration_sec": 3762,
-      "views": 6477,
+      "views": 6648,
       "likes": 6,
       "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/_Wiw4sppaa4/hqdefault.jpg"
@@ -3254,7 +3278,7 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 120,
-      "views": 1091,
+      "views": 1093,
       "likes": 29,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/3RMpptFUks4/hqdefault.jpg"
@@ -3266,7 +3290,7 @@
       "month": "2026-12",
       "type": "mid",
       "duration_sec": 366,
-      "views": 10415,
+      "views": 11013,
       "likes": 0,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/qDEQXjF9srU/hqdefault.jpg"
@@ -3278,7 +3302,7 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 168,
-      "views": 1106,
+      "views": 1110,
       "likes": 41,
       "comments": 12,
       "thumbnail": "https://i.ytimg.com/vi/PwYqNgPrVhE/hqdefault.jpg"
@@ -3290,7 +3314,7 @@
       "month": "2026-12",
       "type": "mid",
       "duration_sec": 299,
-      "views": 10260,
+      "views": 10720,
       "likes": 2,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/TwI5ZHewXVQ/hqdefault.jpg"
@@ -3302,7 +3326,7 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 140,
-      "views": 1135,
+      "views": 1136,
       "likes": 53,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/jRqY2HcnYCs/hqdefault.jpg"
@@ -3338,7 +3362,7 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 126,
-      "views": 5100,
+      "views": 5099,
       "likes": 59,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/beYSCSfrheo/hqdefault.jpg"
@@ -3350,8 +3374,8 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 53,
-      "views": 130291,
-      "likes": 2626,
+      "views": 130566,
+      "likes": 2636,
       "comments": 92,
       "thumbnail": "https://i.ytimg.com/vi/OjvHPoyZGds/hqdefault.jpg"
     },
@@ -3386,7 +3410,7 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 101,
-      "views": 7583,
+      "views": 7592,
       "likes": 70,
       "comments": 17,
       "thumbnail": "https://i.ytimg.com/vi/Sw1rwvHgpn4/hqdefault.jpg"
@@ -3398,7 +3422,7 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 84,
-      "views": 18433,
+      "views": 18435,
       "likes": 126,
       "comments": 5,
       "thumbnail": "https://i.ytimg.com/vi/-hV325uiSSw/hqdefault.jpg"
@@ -3434,7 +3458,7 @@
       "month": "2026-12",
       "type": "short",
       "duration_sec": 76,
-      "views": 2575,
+      "views": 2574,
       "likes": 14,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/_XpSlDxJcCo/hqdefault.jpg"
@@ -3482,7 +3506,7 @@
       "month": "2026-12",
       "type": "mid",
       "duration_sec": 354,
-      "views": 12143,
+      "views": 12151,
       "likes": 5,
       "comments": 2,
       "thumbnail": "https://i.ytimg.com/vi/uwkiNzUQRUY/hqdefault.jpg"
@@ -3506,7 +3530,7 @@
       "month": "2026-12",
       "type": "long",
       "duration_sec": 5944,
-      "views": 42423,
+      "views": 42424,
       "likes": 9,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/7kO1DazKQ0Q/hqdefault.jpg"
@@ -3566,7 +3590,7 @@
       "month": "2026-12",
       "type": "mid",
       "duration_sec": 256,
-      "views": 24144,
+      "views": 24145,
       "likes": 75,
       "comments": 37,
       "thumbnail": "https://i.ytimg.com/vi/P9XBd0fmmHI/hqdefault.jpg"
@@ -3842,7 +3866,7 @@
       "month": "2026-11",
       "type": "mid",
       "duration_sec": 730,
-      "views": 25137,
+      "views": 25140,
       "likes": 60,
       "comments": 32,
       "thumbnail": "https://i.ytimg.com/vi/z-dKpEv-TL8/hqdefault.jpg"
@@ -3878,7 +3902,7 @@
       "month": "2026-11",
       "type": "mid",
       "duration_sec": 274,
-      "views": 31245,
+      "views": 31249,
       "likes": 2,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/jxth0z4hurE/hqdefault.jpg"
@@ -4070,7 +4094,7 @@
       "month": "2026-11",
       "type": "mid",
       "duration_sec": 356,
-      "views": 14745,
+      "views": 14746,
       "likes": 3,
       "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/0iZrcUT0DA0/hqdefault.jpg"
@@ -4178,8 +4202,8 @@
       "month": "2026-11",
       "type": "mid",
       "duration_sec": 262,
-      "views": 54907,
-      "likes": 194,
+      "views": 54909,
+      "likes": 195,
       "comments": 11,
       "thumbnail": "https://i.ytimg.com/vi/siFCUH8MU1c/hqdefault.jpg"
     },
@@ -4226,7 +4250,7 @@
       "month": "2026-11",
       "type": "short",
       "duration_sec": 79,
-      "views": 47273,
+      "views": 47274,
       "likes": 257,
       "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/cQ_djcxEKP8/hqdefault.jpg"
@@ -4238,7 +4262,7 @@
       "month": "2026-11",
       "type": "short",
       "duration_sec": 75,
-      "views": 49895,
+      "views": 49897,
       "likes": 259,
       "comments": 3,
       "thumbnail": "https://i.ytimg.com/vi/mDLCTmfYZiM/hqdefault.jpg"
@@ -4280,16 +4304,16 @@
       "thumbnail": "https://i.ytimg.com/vi/MNQ-ubpA7tc/hqdefault.jpg"
     },
     {
-      "id": "Dh8zpsx6WDc",
-      "title": "How Emmett Johnson Went From One Major Offer to the Kansas City Chiefs",
-      "published": "2026-11-17",
+      "id": "WgT64ix24J0",
+      "title": "Jalon Daniels Explains How Baker Mayfield Helped Him Beat Dallas",
+      "published": "2026-11-18",
       "month": "2026-11",
       "type": "mid",
-      "duration_sec": 306,
-      "views": 30198,
-      "likes": 370,
-      "comments": 41,
-      "thumbnail": "https://i.ytimg.com/vi/Dh8zpsx6WDc/hqdefault.jpg"
+      "duration_sec": 359,
+      "views": 27213,
+      "likes": 1,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/WgT64ix24J0/hqdefault.jpg"
     },
     {
       "id": "Dh8zpsx6WDc",
@@ -4310,8 +4334,8 @@
       "month": "2026-11",
       "type": "short",
       "duration_sec": 79,
-      "views": 79794,
-      "likes": 625,
+      "views": 79795,
+      "likes": 626,
       "comments": 11,
       "thumbnail": "https://i.ytimg.com/vi/FkWWBXkzimk/hqdefault.jpg"
     },
@@ -4322,7 +4346,7 @@
       "month": "2026-11",
       "type": "long",
       "duration_sec": 4347,
-      "views": 75265,
+      "views": 75268,
       "likes": 29,
       "comments": 3,
       "thumbnail": "https://i.ytimg.com/vi/_Gg15qsjsgI/hqdefault.jpg"
@@ -4346,7 +4370,7 @@
       "month": "2026-11",
       "type": "short",
       "duration_sec": 64,
-      "views": 47791,
+      "views": 47797,
       "likes": 367,
       "comments": 7,
       "thumbnail": "https://i.ytimg.com/vi/Y68XSdt--1I/hqdefault.jpg"
@@ -4430,7 +4454,7 @@
       "month": "2026-11",
       "type": "short",
       "duration_sec": 128,
-      "views": 58192,
+      "views": 58194,
       "likes": 911,
       "comments": 64,
       "thumbnail": "https://i.ytimg.com/vi/BzGrFW4Apfk/hqdefault.jpg"
@@ -4670,7 +4694,7 @@
       "month": "2026-11",
       "type": "short",
       "duration_sec": 96,
-      "views": 44659,
+      "views": 44661,
       "likes": 353,
       "comments": 3,
       "thumbnail": "https://i.ytimg.com/vi/am-6RrMmqvk/hqdefault.jpg"
@@ -4814,7 +4838,7 @@
       "month": "2026-11",
       "type": "short",
       "duration_sec": 73,
-      "views": 34681,
+      "views": 34682,
       "likes": 261,
       "comments": 3,
       "thumbnail": "https://i.ytimg.com/vi/InzEObMpcWk/hqdefault.jpg"
@@ -4982,7 +5006,7 @@
       "month": "2026-11",
       "type": "mid",
       "duration_sec": 235,
-      "views": 48938,
+      "views": 48940,
       "likes": 159,
       "comments": 42,
       "thumbnail": "https://i.ytimg.com/vi/HpOtr2G4pEk/hqdefault.jpg"
@@ -5018,7 +5042,7 @@
       "month": "2026-10",
       "type": "short",
       "duration_sec": 120,
-      "views": 63318,
+      "views": 63320,
       "likes": 1321,
       "comments": 66,
       "thumbnail": "https://i.ytimg.com/vi/5s1Ew-tPu10/hqdefault.jpg"
@@ -5333,7 +5357,7 @@
       "views": 900,
       "likes": 17,
       "comments": 0,
-      "thumbnail": "https://i9.ytimg.com/vi/OuFDbAxQXB0/hqdefault.jpg?sqp=COi98tgG&rs=AOn4CLAeVCZyV5b4fEm_7n-D8zZps5bcvg"
+      "thumbnail": "https://i9.ytimg.com/vi/OuFDbAxQXB0/hqdefault.jpg?sqp=CNTl8tgG&rs=AOn4CLCa7ih2Y3fqVcZZCu0JNGPOJIFYcw"
     },
     {
       "id": "cW3qhNKcOOM",
@@ -5402,7 +5426,7 @@
       "month": "2026-10",
       "type": "mid",
       "duration_sec": 886,
-      "views": 40066,
+      "views": 40074,
       "likes": 238,
       "comments": 18,
       "thumbnail": "https://i.ytimg.com/vi/_w1qEA8Gnds/hqdefault.jpg"
@@ -5438,7 +5462,7 @@
       "month": "2026-10",
       "type": "long",
       "duration_sec": 3257,
-      "views": 65446,
+      "views": 65447,
       "likes": 17,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/msLaWEymGp8/hqdefault.jpg"
@@ -5678,7 +5702,7 @@
       "month": "2026-10",
       "type": "short",
       "duration_sec": 86,
-      "views": 5476,
+      "views": 5479,
       "likes": 158,
       "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/lzUxpNmowMQ/hqdefault.jpg"
@@ -5870,7 +5894,7 @@
       "month": "2026-10",
       "type": "short",
       "duration_sec": 80,
-      "views": 117094,
+      "views": 117095,
       "likes": 3740,
       "comments": 476,
       "thumbnail": "https://i.ytimg.com/vi/XXTGDhRWv1U/hqdefault.jpg"
@@ -6146,8 +6170,8 @@
       "month": "2026-10",
       "type": "short",
       "duration_sec": 64,
-      "views": 444606,
-      "likes": 14036,
+      "views": 444626,
+      "likes": 14037,
       "comments": 321,
       "thumbnail": "https://i.ytimg.com/vi/tebEnEooSjo/hqdefault.jpg"
     },
@@ -7070,7 +7094,7 @@
       "month": "2026-09",
       "type": "short",
       "duration_sec": 39,
-      "views": 9638,
+      "views": 9640,
       "likes": 180,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/tN3zPe3gm54/hqdefault.jpg"
@@ -7190,8 +7214,8 @@
       "month": "2026-09",
       "type": "short",
       "duration_sec": 108,
-      "views": 2165564,
-      "likes": 68096,
+      "views": 2165567,
+      "likes": 68097,
       "comments": 594,
       "thumbnail": "https://i.ytimg.com/vi/3yuqHB3KtDg/hqdefault.jpg"
     },
@@ -7442,7 +7466,7 @@
       "month": "2026-08",
       "type": "long",
       "duration_sec": 2727,
-      "views": 42213,
+      "views": 42215,
       "likes": 400,
       "comments": 52,
       "thumbnail": "https://i.ytimg.com/vi/T1waul7OsiE/hqdefault.jpg"
@@ -7598,7 +7622,7 @@
       "month": "2026-08",
       "type": "long",
       "duration_sec": 2568,
-      "views": 29966,
+      "views": 29967,
       "likes": 366,
       "comments": 45,
       "thumbnail": "https://i.ytimg.com/vi/h-8r_cWNTCY/hqdefault.jpg"
@@ -7880,18 +7904,6 @@
       "thumbnail": "https://i.ytimg.com/vi/gLaegJ_eALQ/hqdefault.jpg"
     },
     {
-      "id": "pFAHBau72UE",
-      "title": "Why Brandon Cisse Might Be the Next Elite NFL DB",
-      "published": "2026-04-22",
-      "month": "2026-04",
-      "type": "short",
-      "duration_sec": 33,
-      "views": 37093,
-      "likes": 84,
-      "comments": 3,
-      "thumbnail": "https://i.ytimg.com/vi/pFAHBau72UE/hqdefault.jpg"
-    },
-    {
       "id": "0EdOdRNzz2I",
       "title": "Your Insider Access to the Latest NFL News",
       "published": "2026-04-26",
@@ -7902,6 +7914,18 @@
       "likes": 1377,
       "comments": 2,
       "thumbnail": "https://i.ytimg.com/vi/0EdOdRNzz2I/hqdefault.jpg"
+    },
+    {
+      "id": "8Dhk-enjqos",
+      "title": "Meet NFL Draft Prospect Jalon Daniels \ud83d\udc40",
+      "published": "2026-04-22",
+      "month": "2026-04",
+      "type": "short",
+      "duration_sec": 87,
+      "views": 27139,
+      "likes": 16,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/8Dhk-enjqos/hqdefault.jpg"
     },
     {
       "id": "QoWvRwJW0GU",
@@ -8090,7 +8114,7 @@
       "month": "2026-04",
       "type": "short",
       "duration_sec": 72,
-      "views": 26684,
+      "views": 26685,
       "likes": 40,
       "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/VJlrYhjJfbo/hqdefault.jpg"
@@ -8354,7 +8378,7 @@
       "month": "2026-04",
       "type": "mid",
       "duration_sec": 1199,
-      "views": 30115,
+      "views": 30120,
       "likes": 23,
       "comments": 22,
       "thumbnail": "https://i.ytimg.com/vi/wWsTtazHcbI/hqdefault.jpg"
@@ -8645,7 +8669,7 @@
       "views": 73,
       "likes": 3,
       "comments": 0,
-      "thumbnail": "https://i9.ytimg.com/vi/4eDPwbsFUPo/hqdefault.jpg?sqp=COi98tgG&rs=AOn4CLDjDZUI0INRpXDAgulSydTpjdbOlA"
+      "thumbnail": "https://i9.ytimg.com/vi/4eDPwbsFUPo/hqdefault.jpg?sqp=CNTl8tgG&rs=AOn4CLBwY9acIViknJxFUI60Ayrg1ajuJQ"
     },
     {
       "id": "3Wgyrk4lKhM",
@@ -9080,18 +9104,6 @@
       "thumbnail": "https://i.ytimg.com/vi/csJIEHDhSjo/hqdefault.jpg"
     },
     {
-      "id": "4NfcbWKF5yM",
-      "title": "NFL Stars Join Jordan Schultz Live From Super Bowl Media Week",
-      "published": "2026-02-07",
-      "month": "2026-02",
-      "type": "long",
-      "duration_sec": 3140,
-      "views": 74323,
-      "likes": 10,
-      "comments": 1,
-      "thumbnail": "https://i.ytimg.com/vi/4NfcbWKF5yM/hqdefault.jpg"
-    },
-    {
       "id": "ZeusvOaZpmg",
       "title": "Draymond & Jordan's Super Bowl Picks \ud83c\udfc6 | WIDGTAF",
       "published": "2026-02-08",
@@ -9102,6 +9114,18 @@
       "likes": 1,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/ZeusvOaZpmg/hqdefault.jpg"
+    },
+    {
+      "id": "4NfcbWKF5yM",
+      "title": "NFL Stars Join Jordan Schultz Live From Super Bowl Media Week",
+      "published": "2026-02-07",
+      "month": "2026-02",
+      "type": "long",
+      "duration_sec": 3140,
+      "views": 74323,
+      "likes": 10,
+      "comments": 1,
+      "thumbnail": "https://i.ytimg.com/vi/4NfcbWKF5yM/hqdefault.jpg"
     },
     {
       "id": "iY53lYhsf2g",
@@ -10280,18 +10304,6 @@
       "thumbnail": "https://i.ytimg.com/vi/2cTw6ku1UzE/hqdefault.jpg"
     },
     {
-      "id": "-2aPT8zpbbI",
-      "title": "Before he was an NFL star at TE, Oronde Gadsden had to transition from his natural spot at WR.",
-      "published": "2026-01-03",
-      "month": "2026-01",
-      "type": "short",
-      "duration_sec": 57,
-      "views": 16610,
-      "likes": 89,
-      "comments": 0,
-      "thumbnail": "https://i.ytimg.com/vi/-2aPT8zpbbI/hqdefault.jpg"
-    },
-    {
       "id": "bHcGNrGnLBU",
       "title": "Oronde Gadsen turned down a lucrative NIL deal to stay loyal at Syracuse. | WIDGTAF",
       "published": "2026-01-04",
@@ -11231,8 +11243,8 @@
       "watch_hrs": 2661.0,
       "subs_gained": 110,
       "subs_lost": 10,
-      "shorts_views": 124809,
-      "vod_views": 8977
+      "shorts_views": 124001,
+      "vod_views": 8892
     },
     "2026-12-09": {
       "total_views": 159956,
@@ -11819,19 +11831,19 @@
       },
       "2026-12": {
         "SHORTS": {
-          "views": 427638,
-          "engaged_views": 195002,
-          "watch_hours": 3672.3,
+          "views": 426830,
+          "engaged_views": 194771,
+          "watch_hours": 3665.8,
           "avg_view_sec": 62,
-          "avg_pct_viewed": 80,
+          "avg_pct_viewed": 79.96,
           "likes": 8805,
           "comments": 241,
-          "shares": 342
+          "shares": 341
         },
         "VIDS": {
-          "views": 265226,
-          "engaged_views": 159545,
-          "watch_hours": 30106.2,
+          "views": 265141,
+          "engaged_views": 159511,
+          "watch_hours": 30097.5,
           "avg_view_sec": 645,
           "avg_pct_viewed": 21.65,
           "likes": 250,
@@ -11839,14 +11851,14 @@
           "shares": 54
         },
         "ALL": {
-          "views": 692864,
-          "engaged_views": 354547,
-          "watch_hours": 33778.5,
+          "views": 691971,
+          "engaged_views": 354282,
+          "watch_hours": 33763.3,
           "avg_view_sec": 343,
-          "avg_pct_viewed": 53.74,
+          "avg_pct_viewed": 53.71,
           "likes": 9055,
           "comments": 278,
-          "shares": 396
+          "shares": 395
         },
         "EPISODES": {
           "views": 150012,
@@ -11859,13 +11871,13 @@
           "shares": 23
         },
         "CLIPS": {
-          "views": 115214,
-          "engaged_views": 60010,
+          "views": 115129,
+          "engaged_views": 59976,
           "likes": 180,
           "comments": 31,
           "shares": 31,
-          "watch_hours": 4628.1,
-          "avg_view_sec": 278,
+          "watch_hours": 4619.4,
+          "avg_view_sec": 277,
           "avg_pct_viewed": 24.4
         }
       }
@@ -11984,27 +11996,27 @@
     },
     "reach_through": "2026-12-09",
     "notes": [
-      "2 new day(s) cached \u00b7 115 days total"
+      "0 new day(s) cached \u00b7 115 days total"
     ],
     "retention": {
       "2026-12": {
         "CLIPS": {
-          "r30": 0.7072,
-          "r60": 0.5884
+          "r30": 0.6997,
+          "r60": 0.5812
         },
         "EPISODES": {
-          "r30": 0.9721,
-          "r60": 0.8391
+          "r30": 0.9813,
+          "r60": 0.6849
         }
       },
       "2026-11": {
         "CLIPS": {
-          "r30": 0.6945,
-          "r60": 0.557
+          "r30": 0.6902,
+          "r60": 0.5546
         },
         "EPISODES": {
-          "r30": 0.8349,
-          "r60": 0.5428
+          "r30": 0.8345,
+          "r60": 0.5429
         }
       },
       "2026-10": {
@@ -12067,6 +12079,12 @@
           "r60": 0.6459
         }
       },
+      "2025-12": {
+        "EPISODES": {
+          "r30": 0.7579,
+          "r60": 0.4715
+        }
+      },
       "2025-08": {
         "EPISODES": {
           "r30": 0.7024,
@@ -12077,12 +12095,6 @@
         "EPISODES": {
           "r30": 0.8124,
           "r60": 0.5733
-        }
-      },
-      "2025-12": {
-        "EPISODES": {
-          "r30": 0.7579,
-          "r60": 0.4715
         }
       },
       "2025-11": {
