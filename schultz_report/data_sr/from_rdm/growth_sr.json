@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-11",
- "pulled": "2026-12-12T02:39+00:00",
+ "through": "2026-12-12",
+ "pulled": "2026-12-13T01:39+00:00",
  "instagram": {
-  "followers_now": 4167,
+  "followers_now": 4182,
   "windows": [
    {
     "start": "2026-08-18",
@@ -168,13 +168,13 @@
    },
    {
     "start": "2026-12-07",
-    "end": "2026-12-11",
+    "end": "2026-12-12",
     "partial": true,
-    "views": 1456570,
-    "interactions": 82383,
-    "follows": 348,
-    "unfollows": 24,
-    "net_followers": 324
+    "views": 1530793,
+    "interactions": 85917,
+    "follows": 400,
+    "unfollows": 32,
+    "net_followers": 368
    }
   ],
   "posts": [
@@ -183,7 +183,7 @@
     "created": "2026-12-03",
     "text": "DeSean Jackson on becoming a head coach and the advice he got from Deion, McVay, and Andy Reid \ud83c\udfc8\n\nCongrats on the new @bcugridiron job, @0ne",
     "type": "VIDEO",
-    "views": 338,
+    "views": 339,
     "likes": 18,
     "comments": 0
    },
@@ -192,8 +192,8 @@
     "created": "2026-12-02",
     "text": "DeSean Jackson on why players respect coaches who have played the game themselves \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 1833,
-    "likes": 54,
+    "views": 1852,
+    "likes": 55,
     "comments": 1
    },
    {
@@ -201,18 +201,9 @@
     "created": "2026-11-30",
     "text": "Delaware State HC and NFL legend DeSean Jackson on the mindset and traits he looks for in recruits \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 10587,
+    "views": 10610,
     "likes": 106,
     "comments": 8
-   },
-   {
-    "url": "https://www.instagram.com/reel/Df-6aUKP_JG/",
-    "created": "2026-11-21",
-    "text": "@lacy.himself breaks down which NFL players can really game and who he thinks will be grinding GTA 6 \ud83c\udfae",
-    "type": "VIDEO",
-    "views": 1497,
-    "likes": 28,
-    "comments": 0
    }
   ]
  }
