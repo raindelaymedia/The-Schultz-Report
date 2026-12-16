@@ -2,9 +2,9 @@
  "start": "2026-08-18",
  "window_days": 7,
  "through": "2026-12-15",
- "pulled": "2026-12-16T14:16+00:00",
+ "pulled": "2026-12-16T19:46+00:00",
  "instagram": {
-  "followers_now": 4285,
+  "followers_now": 4314,
   "windows": [
    {
     "start": "2026-08-18",
@@ -180,11 +180,11 @@
     "start": "2026-12-14",
     "end": "2026-12-15",
     "partial": true,
-    "views": 606977,
+    "views": 607000,
     "interactions": 30204,
-    "follows": 42,
-    "unfollows": 8,
-    "net_followers": 34
+    "follows": 97,
+    "unfollows": 14,
+    "net_followers": 83
    }
   ],
   "posts": [
@@ -202,8 +202,8 @@
     "created": "2026-12-02",
     "text": "DeSean Jackson on why players respect coaches who have played the game themselves \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 1884,
-    "likes": 56,
+    "views": 1887,
+    "likes": 57,
     "comments": 1
    },
    {
@@ -211,7 +211,7 @@
     "created": "2026-11-30",
     "text": "Delaware State HC and NFL legend DeSean Jackson on the mindset and traits he looks for in recruits \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 10631,
+    "views": 10632,
     "likes": 106,
     "comments": 8
    }
