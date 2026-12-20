@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-18",
- "pulled": "2026-12-19T15:08+00:00",
+ "through": "2026-12-19",
+ "pulled": "2026-12-20T15:22+00:00",
  "instagram": {
-  "followers_now": 4362,
+  "followers_now": 4378,
   "windows": [
    {
     "start": "2026-08-18",
@@ -80,7 +80,7 @@
     "start": "2026-10-05",
     "end": "2026-10-11",
     "partial": false,
-    "views": 710926,
+    "views": 710927,
     "interactions": 28696,
     "follows": 683,
     "unfollows": 639,
@@ -170,7 +170,7 @@
     "start": "2026-12-07",
     "end": "2026-12-13",
     "partial": false,
-    "views": 1704759,
+    "views": 1704760,
     "interactions": 95114,
     "follows": 445,
     "unfollows": 49,
@@ -178,13 +178,13 @@
    },
    {
     "start": "2026-12-14",
-    "end": "2026-12-18",
+    "end": "2026-12-19",
     "partial": true,
-    "views": 1283609,
-    "interactions": 69717,
-    "follows": 181,
-    "unfollows": 29,
-    "net_followers": 152
+    "views": 1499972,
+    "interactions": 81603,
+    "follows": 195,
+    "unfollows": 33,
+    "net_followers": 162
    }
   ],
   "posts": [
@@ -193,7 +193,7 @@
     "created": "2026-12-17",
     "text": "Hall of Fame QB Kurt Warner says Shedeur Sanders is trending in the right direction \ud83d\udcc8",
     "type": "VIDEO",
-    "views": 300,
+    "views": 307,
     "likes": 11,
     "comments": 0
    },
@@ -202,7 +202,7 @@
     "created": "2026-12-16",
     "text": "Colts S Cam Bynum on being one of the few Filipino players in the NFL and his bond with Manny Pacquiao \ud83c\uddf5\ud83c\udded",
     "type": "VIDEO",
-    "views": 157,
+    "views": 160,
     "likes": 2,
     "comments": 0
    },
@@ -211,7 +211,7 @@
     "created": "2026-12-03",
     "text": "DeSean Jackson on becoming a head coach and the advice he got from Deion, McVay, and Andy Reid \ud83c\udfc8\n\nCongrats on the new @bcugridiron job, @0ne",
     "type": "VIDEO",
-    "views": 395,
+    "views": 397,
     "likes": 19,
     "comments": 0
    },
@@ -220,7 +220,7 @@
     "created": "2026-12-02",
     "text": "DeSean Jackson on why players respect coaches who have played the game themselves \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 1914,
+    "views": 1916,
     "likes": 57,
     "comments": 1
    },
@@ -229,7 +229,7 @@
     "created": "2026-11-30",
     "text": "Delaware State HC and NFL legend DeSean Jackson on the mindset and traits he looks for in recruits \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 10665,
+    "views": 10668,
     "likes": 108,
     "comments": 8
    }
