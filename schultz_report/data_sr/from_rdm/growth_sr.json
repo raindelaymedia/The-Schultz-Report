@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-21",
- "pulled": "2026-12-22T17:02+00:00",
+ "through": "2026-12-22",
+ "pulled": "2026-12-23T16:55+00:00",
  "instagram": {
-  "followers_now": 4513,
+  "followers_now": 4533,
   "windows": [
    {
     "start": "2026-08-18",
@@ -160,7 +160,7 @@
     "start": "2026-11-30",
     "end": "2026-12-06",
     "partial": false,
-    "views": 1245874,
+    "views": 1245875,
     "interactions": 68930,
     "follows": 693,
     "unfollows": 55,
@@ -180,7 +180,7 @@
     "start": "2026-12-14",
     "end": "2026-12-20",
     "partial": false,
-    "views": 2067512,
+    "views": 2067522,
     "interactions": 101274,
     "follows": 265,
     "unfollows": 42,
@@ -188,13 +188,13 @@
    },
    {
     "start": "2026-12-21",
-    "end": "2026-12-21",
+    "end": "2026-12-22",
     "partial": true,
-    "views": 1443401,
-    "interactions": 88068,
-    "follows": 80,
-    "unfollows": 6,
-    "net_followers": 74
+    "views": 2409731,
+    "interactions": 148938,
+    "follows": 119,
+    "unfollows": 14,
+    "net_followers": 105
    }
   ],
   "posts": [
@@ -212,7 +212,7 @@
     "created": "2026-12-16",
     "text": "Colts S Cam Bynum on being one of the few Filipino players in the NFL and his bond with Manny Pacquiao \ud83c\uddf5\ud83c\udded",
     "type": "VIDEO",
-    "views": 167,
+    "views": 172,
     "likes": 3,
     "comments": 0
    },
@@ -221,7 +221,7 @@
     "created": "2026-12-03",
     "text": "DeSean Jackson on becoming a head coach and the advice he got from Deion, McVay, and Andy Reid \ud83c\udfc8\n\nCongrats on the new @bcugridiron job, @0ne",
     "type": "VIDEO",
-    "views": 399,
+    "views": 401,
     "likes": 19,
     "comments": 0
    },
@@ -230,7 +230,7 @@
     "created": "2026-12-02",
     "text": "DeSean Jackson on why players respect coaches who have played the game themselves \ud83c\udfc8",
     "type": "VIDEO",
-    "views": 1921,
+    "views": 1923,
     "likes": 57,
     "comments": 1
    }
