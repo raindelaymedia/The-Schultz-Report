@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-22",
- "pulled": "2026-12-23T16:55+00:00",
+ "through": "2026-12-23",
+ "pulled": "2026-12-24T16:46+00:00",
  "instagram": {
-  "followers_now": 4533,
+  "followers_now": 4575,
   "windows": [
    {
     "start": "2026-08-18",
@@ -180,7 +180,7 @@
     "start": "2026-12-14",
     "end": "2026-12-20",
     "partial": false,
-    "views": 2067522,
+    "views": 2067526,
     "interactions": 101274,
     "follows": 265,
     "unfollows": 42,
@@ -188,13 +188,13 @@
    },
    {
     "start": "2026-12-21",
-    "end": "2026-12-22",
+    "end": "2026-12-23",
     "partial": true,
-    "views": 2409731,
-    "interactions": 148938,
-    "follows": 119,
-    "unfollows": 14,
-    "net_followers": 105
+    "views": 3116147,
+    "interactions": 176592,
+    "follows": 164,
+    "unfollows": 17,
+    "net_followers": 147
    }
   ],
   "posts": [
@@ -203,7 +203,7 @@
     "created": "2026-12-17",
     "text": "Hall of Fame QB Kurt Warner says Shedeur Sanders is trending in the right direction \ud83d\udcc8",
     "type": "VIDEO",
-    "views": 321,
+    "views": 325,
     "likes": 12,
     "comments": 0
    },
@@ -212,7 +212,7 @@
     "created": "2026-12-16",
     "text": "Colts S Cam Bynum on being one of the few Filipino players in the NFL and his bond with Manny Pacquiao \ud83c\uddf5\ud83c\udded",
     "type": "VIDEO",
-    "views": 172,
+    "views": 174,
     "likes": 3,
     "comments": 0
    },
@@ -224,15 +224,6 @@
     "views": 401,
     "likes": 19,
     "comments": 0
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgbYs5cxr05/",
-    "created": "2026-12-02",
-    "text": "DeSean Jackson on why players respect coaches who have played the game themselves \ud83c\udfc8",
-    "type": "VIDEO",
-    "views": 1923,
-    "likes": 57,
-    "comments": 1
    }
   ]
  }
