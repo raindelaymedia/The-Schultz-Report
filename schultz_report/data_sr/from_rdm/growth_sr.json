@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-23",
- "pulled": "2026-12-24T16:46+00:00",
+ "through": "2026-12-24",
+ "pulled": "2026-12-25T16:49+00:00",
  "instagram": {
-  "followers_now": 4575,
+  "followers_now": 4609,
   "windows": [
    {
     "start": "2026-08-18",
@@ -170,7 +170,7 @@
     "start": "2026-12-07",
     "end": "2026-12-13",
     "partial": false,
-    "views": 1704760,
+    "views": 1704761,
     "interactions": 95114,
     "follows": 445,
     "unfollows": 49,
@@ -180,7 +180,7 @@
     "start": "2026-12-14",
     "end": "2026-12-20",
     "partial": false,
-    "views": 2067526,
+    "views": 2067533,
     "interactions": 101274,
     "follows": 265,
     "unfollows": 42,
@@ -188,13 +188,13 @@
    },
    {
     "start": "2026-12-21",
-    "end": "2026-12-23",
+    "end": "2026-12-24",
     "partial": true,
-    "views": 3116147,
-    "interactions": 176592,
-    "follows": 164,
+    "views": 3589969,
+    "interactions": 199227,
+    "follows": 204,
     "unfollows": 17,
-    "net_followers": 147
+    "net_followers": 187
    }
   ],
   "posts": [
@@ -214,15 +214,6 @@
     "type": "VIDEO",
     "views": 174,
     "likes": 3,
-    "comments": 0
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dgf1AQiB2IA/",
-    "created": "2026-12-03",
-    "text": "DeSean Jackson on becoming a head coach and the advice he got from Deion, McVay, and Andy Reid \ud83c\udfc8\n\nCongrats on the new @bcugridiron job, @0ne",
-    "type": "VIDEO",
-    "views": 401,
-    "likes": 19,
     "comments": 0
    }
   ]
