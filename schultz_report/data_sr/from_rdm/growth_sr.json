@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-25",
- "pulled": "2026-12-26T15:58+00:00",
+ "through": "2026-12-26",
+ "pulled": "2026-12-27T16:20+00:00",
  "instagram": {
-  "followers_now": 4624,
+  "followers_now": 4633,
   "windows": [
    {
     "start": "2026-08-18",
@@ -188,13 +188,13 @@
    },
    {
     "start": "2026-12-21",
-    "end": "2026-12-25",
+    "end": "2026-12-26",
     "partial": true,
-    "views": 3764103,
-    "interactions": 208319,
-    "follows": 204,
-    "unfollows": 17,
-    "net_followers": 187
+    "views": 3899218,
+    "interactions": 214400,
+    "follows": 235,
+    "unfollows": 24,
+    "net_followers": 211
    }
   ],
   "posts": [
