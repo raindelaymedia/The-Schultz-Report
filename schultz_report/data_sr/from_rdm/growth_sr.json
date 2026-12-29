@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-27",
- "pulled": "2026-12-28T20:18+00:00",
+ "through": "2026-12-28",
+ "pulled": "2026-12-29T17:29+00:00",
  "instagram": {
-  "followers_now": 4671,
+  "followers_now": 4728,
   "windows": [
    {
     "start": "2026-08-18",
@@ -190,20 +190,39 @@
     "start": "2026-12-21",
     "end": "2026-12-27",
     "partial": false,
-    "views": 4428606,
+    "views": 4428628,
     "interactions": 232044,
     "follows": 265,
     "unfollows": 29,
     "net_followers": 236
+   },
+   {
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "partial": true,
+    "views": 686903,
+    "interactions": 37146,
+    "follows": 67,
+    "unfollows": 4,
+    "net_followers": 63
    }
   ],
   "posts": [
+   {
+    "url": "https://www.instagram.com/reel/Dhif5jhMGDM/",
+    "created": "2026-12-29",
+    "text": "Joe Thomas famously skipped the 2007 NFL Draft to go fishing with his dad on Lake Michigan \ud83c\udfa3",
+    "type": "VIDEO",
+    "views": 213,
+    "likes": 7,
+    "comments": 0
+   },
    {
     "url": "https://www.instagram.com/reel/DhDikbLRYGz/",
     "created": "2026-12-17",
     "text": "Hall of Fame QB Kurt Warner says Shedeur Sanders is trending in the right direction \ud83d\udcc8",
     "type": "VIDEO",
-    "views": 327,
+    "views": 330,
     "likes": 12,
     "comments": 0
    },
@@ -212,7 +231,7 @@
     "created": "2026-12-16",
     "text": "Colts S Cam Bynum on being one of the few Filipino players in the NFL and his bond with Manny Pacquiao \ud83c\uddf5\ud83c\udded",
     "type": "VIDEO",
-    "views": 174,
+    "views": 177,
     "likes": 3,
     "comments": 0
    }
