@@ -1,10 +1,10 @@
 {
  "start": "2026-08-18",
  "window_days": 7,
- "through": "2026-12-31",
- "pulled": "2027-01-01T17:37+00:00",
+ "through": "2027-01-01",
+ "pulled": "2027-01-02T16:29+00:00",
  "instagram": {
-  "followers_now": 4888,
+  "followers_now": 4902,
   "windows": [
    {
     "start": "2026-08-18",
@@ -190,7 +190,7 @@
     "start": "2026-12-21",
     "end": "2026-12-27",
     "partial": false,
-    "views": 4428645,
+    "views": 4428647,
     "interactions": 232044,
     "follows": 265,
     "unfollows": 29,
@@ -198,13 +198,13 @@
    },
    {
     "start": "2026-12-28",
-    "end": "2026-12-31",
+    "end": "2027-01-01",
     "partial": true,
-    "views": 2085546,
-    "interactions": 111879,
-    "follows": 246,
-    "unfollows": 17,
-    "net_followers": 229
+    "views": 2352249,
+    "interactions": 126877,
+    "follows": 267,
+    "unfollows": 24,
+    "net_followers": 243
    }
   ],
   "posts": [
@@ -213,7 +213,7 @@
     "created": "2026-12-29",
     "text": "Joe Thomas famously skipped the 2007 NFL Draft to go fishing with his dad on Lake Michigan \ud83c\udfa3",
     "type": "VIDEO",
-    "views": 1430,
+    "views": 1440,
     "likes": 39,
     "comments": 0
    },
